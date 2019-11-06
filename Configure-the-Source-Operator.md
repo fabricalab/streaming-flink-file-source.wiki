@@ -1,8 +1,7 @@
 `JsonFileConsumerConfig<Pojo>` allow you to setup the `JsonFileConsumer<Pojo>`, the following code snippet shows how use that class to read a file and handling mutation:
 ```java
 final StreamExecutionEnvironment env = StreamExecutionEnvironment.getExecutionEnvironment();
-final JsonFileConsumerConfig<BusinessConfiguration> config = 
-    new JsonFileConsumerConfig<>(BusinessConfiguration.class)
+final JsonFileConsumerConfig<BusinessConfiguration> config = new JsonFileConsumerConfig<>(BusinessConfiguration.class)
         .setPath("s3://<YOUR_AWESOME_FILE>.json");
 final JsonFileConsumer<BusinessConfiguration> consumer = new JsonFileConsumer<>(config);
 env.setParallelism(parallelism);

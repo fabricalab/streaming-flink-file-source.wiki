@@ -13,3 +13,5 @@ The file can be stored in all [Flink supported file systems](https://ci.apache.o
 - [Amazon s3](https://aws.amazon.com/s3/)
 - [Azure Blob Storage](https://docs.microsoft.com/en-us/azure/storage/)
 - [Apache Hadoop HDFS](https://hadoop.apache.org/)
+
+For a complete example, [JsonFileConsumerTest](https://github.com/fabricalab/streaming-flink-file-source/blob/master/src/test/java/it/fabricalab/JsonFileConsumerTest.java) contanins unit and integration test that explain how the library works.

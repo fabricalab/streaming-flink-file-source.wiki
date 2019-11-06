@@ -14,7 +14,7 @@ The file can be stored in all [Flink supported file systems](https://ci.apache.o
 - [Azure Blob Storage](https://docs.microsoft.com/en-us/azure/storage/)
 - [Apache Hadoop HDFS](https://hadoop.apache.org/)
 
-Via `JsonFileConsumerConfig` it's possible to configure the following properties, foreach is defined a default value:  
+Via `JsonFileConsumerConfig` it's possible to configure the following properties:  
 
 | Name | Description | Default Value |
 |---|---|---|

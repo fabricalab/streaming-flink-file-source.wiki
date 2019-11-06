@@ -1,4 +1,3 @@
-## Configure the *Source Operator*
 `JsonFileConsumerConfig<Pojo>` allow you to setup the `JsonFileConsumer<Pojo>`, the following code snippet shows how use that class to read a file and handling mutation:
 ```java
 final StreamExecutionEnvironment env = StreamExecutionEnvironment.getExecutionEnvironment();

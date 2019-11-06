@@ -1,1 +1,1 @@
-Welcome!
+This wiki contains an example of how this library works and how configure the *source operator*.
